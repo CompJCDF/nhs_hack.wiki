@@ -13,6 +13,7 @@ For each data source...
 
 Stats Wales Life Expectancy by Local Authority and gender
 https://statswales.wales.gov.uk/Catalogue/Health-and-Social-Care/Life-Expectancy/LifeExpectancy-by-LocalAuthority-Gender
+Guardian article from db: http://www.theguardian.com/news/datablog/2011/jun/08/life-expectancy-uk-data-health
 
 `data/raw/life expectancy/life_exp_la_gender.csv`
 
