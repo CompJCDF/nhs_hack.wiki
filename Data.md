@@ -1,3 +1,13 @@
+## Requirements
+
+For each data source...
+
+* What features in the data do we want to visualise?
+* What are the geographic features -- counties? wards? locations?
+
+
+## Data Sources
+
 ### Life Expectancy
 
 Stats Wales Life Expectancy by Local Authority and gender
@@ -35,5 +45,3 @@ http://www.ons.gov.uk/ons/publications/re-reference-tables.html?edition=tcm%3A77
 Time spent in NHS Wales accident and emergency departments.
 
 `data/raw/ambulance`
-
-
