@@ -48,3 +48,10 @@ http://www.ons.gov.uk/ons/publications/re-reference-tables.html?edition=tcm%3A77
 Time spent in NHS Wales accident and emergency departments.
 
 `data/raw/ambulance`
+
+
+### Abortion
+
+Abortion Data. Age, time of gestation, repeat abortion.
+
+Guardian article : http://www.theguardian.com/news/datablog/2011/may/24/abortion-statistics-england-wales
