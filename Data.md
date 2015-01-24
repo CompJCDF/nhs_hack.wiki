@@ -4,6 +4,7 @@ For each data source...
 
 * What features in the data do we want to visualise?
 * What are the geographic features -- counties? wards? locations?
+* How is the geographic information coded -- are they health board IDs? county names? etc. We need to make this easy to combine with the map data we have.
 
 
 ## Data Sources
